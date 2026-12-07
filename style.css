@@ -1,0 +1,78 @@
+
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;background:#050505;
+ color:#fff;font-family:Arial,sans-serif;
+ display:flex;align-items:center;justify-content:center;
+ padding:20px;overflow-x:hidden
+}
+.bg-glow{
+ position:fixed;width:300px;height:300px;
+ background:#e0000020;filter:blur(100px);
+ top:20%;left:50%;transform:translateX(-50%);
+ pointer-events:none
+}
+.container{width:100%;max-width:390px;position:relative}
+.top{
+ text-align:center;color:#ff3030;font-size:10px;
+ letter-spacing:3px;margin-bottom:20px
+}
+.live-dot,.status-dot{
+ display:inline-block;width:7px;height:7px;
+ border-radius:50%;background:#ff1010;
+ box-shadow:0 0 12px #ff0000;margin-right:7px
+}
+.card{
+ background:linear-gradient(145deg,#171010,#080808);
+ border:1px solid #690000;border-radius:20px;
+ padding:30px 22px;text-align:center;
+ box-shadow:0 0 30px #ff000022
+}
+.logo{
+ font-size:53px;font-weight:900;letter-spacing:7px;
+ color:#ff1515;text-shadow:0 0 12px #ff0000
+}
+.logo span{color:white}
+.subtitle{
+ color:#888;font-size:10px;letter-spacing:4px;
+ margin-top:5px
+}
+.divider{
+ height:1px;background:linear-gradient(90deg,transparent,red,transparent);
+ margin:25px 0
+}
+.status-box{
+ display:inline-block;padding:9px 16px;
+ border:1px solid #5c1010;border-radius:20px;
+ color:#ff4545;font-size:10px;letter-spacing:2px
+}
+label{
+ display:block;text-align:left;margin-top:27px;
+ color:#aaa;font-size:10px;letter-spacing:2px
+}
+input{
+ width:100%;margin-top:10px;padding:16px;
+ background:#050505;border:1px solid #681010;
+ border-radius:9px;color:white;outline:none;
+ font-size:14px
+}
+input:focus{border-color:#ff1515;box-shadow:0 0 12px #ff000033}
+button{
+ width:100%;margin-top:17px;padding:16px;
+ background:linear-gradient(90deg,#a90000,#ff1010);
+ border:1px solid #ff3333;border-radius:9px;
+ color:white;font-weight:bold;letter-spacing:2px;
+ display:flex;justify-content:space-between;
+ cursor:pointer
+}
+#status{color:#ff4242;font-size:11px;margin:22px 0}
+.features{
+ border-top:1px solid #292020;padding-top:20px;
+ display:flex;justify-content:space-between;
+ color:#999;font-size:8px;gap:5px
+}
+footer{
+ display:flex;justify-content:space-between;
+ color:#555;font-size:9px;letter-spacing:1px;
+ margin-top:20px
+}
