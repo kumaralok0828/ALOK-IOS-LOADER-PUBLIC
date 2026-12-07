@@ -1,0 +1,28 @@
+
+async function activate() {
+  const key = document.getElementById("key").value.trim();
+  const status = document.getElementById("status");
+
+  if (!key) {
+    status.textContent = "⚠ ENTER ACTIVATION KEY";
+    return;
+  }
+
+  status.textContent = "GENERATING SECURE HASH...";
+
+  try {
+    const result = await crypto.subtle.digest(
+      "SHA-256",
+      new TextEncoder().encode(key)
+    );
+
+    const hash = Array.from(new Uint8Array(result))
+      .map(b => b.toString(16).padStart(2, "0"))
+      .join("");
+
+    console.log("Activation hash:", hash);
+    status.textContent = "HASH READY - SERVER CONNECTION PENDING";
+  } catch (error) {
+    status.textContent = "SECURE CONNECTION REQUIRED";
+  }
+}
